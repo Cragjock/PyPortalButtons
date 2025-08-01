@@ -1,5 +1,7 @@
 #!/usr/bin/python3
-# steve app
+# SPDX-FileCopyrightText: 2020 Richard Albritton for Adafruit Industries
+#
+# SPDX-License-Identifier: MIT
 """
 target for steve app
 background is map.bmp
